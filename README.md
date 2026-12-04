@@ -1,4 +1,4 @@
-# Jira Edit Blocker
+# Edit Blocker for Jira
 
 Chrome extension that stops Jira Cloud from jumping into edit mode when you click the **Summary** or **Description** of an issue.
 
@@ -30,4 +30,6 @@ All DOM knowledge lives in [`src/selectors.js`](src/selectors.js). Turn on **Deb
 
 ## Privacy
 
-No network requests, no analytics. The only stored data is the three option toggles (`chrome.storage.sync`).
+No network requests, no analytics. The only stored data is the three option toggles (`chrome.storage.sync`). See [PRIVACY.md](PRIVACY.md).
+
+_Not affiliated with or endorsed by Atlassian. Jira is a trademark of Atlassian._

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="280" viewBox="0 0 440 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C66E4"/>
+      <stop offset="1" stop-color="#0747A6"/>
+    </linearGradient>
+  </defs>
+  <rect width="440" height="280" fill="url(#bg)"/>
+
+  <!-- icon (same drawing as icons/icon.svg, white tile) -->
+  <g transform="translate(40 76) scale(1)">
+    <rect x="4" y="4" width="120" height="120" rx="26" fill="#FFFFFF" opacity="0.14"/>
+    <g transform="rotate(45 56 60)">
+      <rect x="45" y="14" width="22" height="16" rx="4" fill="#FFFFFF" opacity="0.75"/>
+      <rect x="45" y="33" width="22" height="50" fill="#FFFFFF"/>
+      <path d="M45 86 H67 L56 106 Z" fill="#FFFFFF"/>
+      <path d="M52.4 99.5 H59.6 L56 106 Z" fill="#0A58C9"/>
+    </g>
+    <circle cx="94" cy="94" r="28" fill="#FFFFFF"/>
+    <circle cx="94" cy="94" r="23" fill="#DE350B"/>
+    <path d="M85 88 V83 a9 9 0 0 1 18 0 V88" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    <rect x="80" y="87" width="28" height="20" rx="4" fill="#FFFFFF"/>
+    <circle cx="94" cy="96" r="3.2" fill="#DE350B"/>
+  </g>
+
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#FFFFFF">
+    <text x="190" y="122" font-size="30" font-weight="700">Edit Blocker</text>
+    <text x="190" y="152" font-size="20" font-weight="400" opacity="0.9">for Jira</text>
+    <text x="190" y="196" font-size="15" opacity="0.85">Click to read.</text>
+    <text x="190" y="217" font-size="15" opacity="0.85">Option+click to edit.</text>
+  </g>
+</svg>

@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "Jira Block Click-to-Edit",
-  "version": "0.1.0",
-  "description": "Stop Jira from entering edit mode when you click Summary or Description. Option+click or the ✏️ button to edit.",
+  "name": "Edit Blocker for Jira",
+  "short_name": "Edit Blocker",
+  "version": "1.0.0",
+  "description": "Stop accidental click-to-edit on Jira issue Summary and Description. Option+click or the Edit button when you mean it.",
   "permissions": ["storage"],
   "background": { "service_worker": "src/background.js" },
   "icons": {
@@ -13,7 +14,7 @@
   },
   "action": {
     "default_popup": "popup/popup.html",
-    "default_title": "Jira Block Edit",
+    "default_title": "Edit Blocker for Jira",
     "default_icon": {
       "16": "icons/icon16.png",
       "32": "icons/icon32.png",
